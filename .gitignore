@@ -1,0 +1,5 @@
+*.vcf*
+*.bam
+*.hdf5
+*.RData
+.ipynb_checkpoints/
